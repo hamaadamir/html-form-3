@@ -1,0 +1,115 @@
+body{
+     margin: 0;
+    padding: 0; 
+}
+.main{
+    width: 100vw;
+    height: 100vh;
+    background:linear-gradient(to bottom right, rgb(21, 21, 91),rgb(125, 37, 125),rgb(198, 66, 123));
+    overflow-x: hidden;
+}
+#courseform{
+    background-color:white;
+    margin: 0 auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 300px;
+    padding: 30px;       
+}
+#hrr{
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 10px 0 20px 0;
+}
+p {
+    font-size: small;
+    color: rgb(106, 193, 227) ;
+}
+.placeholders input{
+    width: 250px;
+    height: 30px;
+}
+.skyblue2{
+    width: 600px;
+    background-color: skyblue;
+    height: 100vh;
+    position: absolute;
+    left: 375px;
+}
+#dob{
+    font-size: small;
+    color: rgb(106, 193, 227) ;
+}
+#dob1 {
+    font-size: small;
+    color: rgb(106, 193, 227) ;
+}
+
+/* #signup{
+    background-color:rgb(250, 244, 182);
+    margin: 40px auto;
+    border: 2px solid black;
+    border-radius: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 600px;
+    padding: 30px;
+    text-align: center;
+}
+#hrrr{
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin:120px 0 0 0;
+} */
+
+.login {
+  width: 100vw;
+  height: 100vh; 
+  background:linear-gradient(to bottom right, rgb(21, 21, 91),rgb(125, 37, 125),rgb(198, 66, 123));
+  overflow-x: hidden;
+   position: relative; 
+}
+#loginform {
+    background-color:white;
+    margin:  0 auto ; 
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+    width: 450px;
+    padding: 30px; 
+    text-align: center;
+    box-sizing: border-box;
+    height: 300px;
+    position: absolute;
+    top: 136px;
+    left: 32.5%; 
+}
+#skyblue{
+    width: 800px;
+    background-color: rgb(106, 193, 227);
+    height: 400px;
+    margin: 90px auto;
+    background-image:  url(istock.webp);
+    background-blend-mode: luminosity;
+    background-size: cover;
+}
+button {
+    width: 250px;
+    height: 40px;
+    background-color:rgb(106, 193, 227);
+    color: white;
+    border: 1px solid white;
+}
+h2{
+     margin-top: -4px;
+     font-size: medium;
+     color: rgb(106, 193, 227);
+}
+#logininput input{
+    width: 250px;
+    height: 30px;
+}
+#or{
+    margin: 2px;
+    color:rgb(106, 193, 227);
+}
+button a{
+    text-decoration: none;
+    color: white;   
+}
